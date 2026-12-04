@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>inteligencia.com | CX / EX</title>
-    <meta name="description" content="Firma especializada en diagnóstico operativo, Customer Experience (CX) y Employee Experience (EX) para la alta dirección en México y Colombia.">
+    <title>inteligencia.com | Diagnóstico Operativo CX / EX</title>
+    <meta name="description" content="Consultoría boutique especializada en diagnóstico operativo en piso, Customer Experience (CX) y Employee Experience (EX) para empresas pequeñas y medianas en México y Colombia.">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://inteligencia.com/">
 
@@ -15,14 +15,14 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://inteligencia.com/">
     <meta property="og:site_name" content="inteligencia.com">
-    <meta property="og:title" content="inteligencia.com | CX / EX">
-    <meta property="og:description" content="Detectamos las fallas reales de su operación que los reportes internos no muestran. Diagnóstico de campo en México y Colombia.">
+    <meta property="og:title" content="inteligencia.com | Diagnóstico Operativo CX / EX">
+    <meta property="og:description" content="Detectamos las fallas reales de su operación en piso que los reportes internos no muestran. Atención directa en México y Colombia.">
     <meta property="og:locale" content="es_MX">
 
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="inteligencia.com | CX / EX">
-    <meta name="twitter:description" content="Detectamos las fallas reales de su operación que los reportes internos no muestran. Diagnóstico de campo para la alta dirección.">
+    <meta name="twitter:title" content="inteligencia.com | Diagnóstico Operativo CX / EX">
+    <meta name="twitter:description" content="Detectamos las fallas reales de su operación en piso que los reportes internos no muestran. Práctica boutique en México y Colombia.">
 
     <!-- Datos Estructurados Schema.org (JSON-LD) -->
     <script type="application/ld+json">
@@ -36,7 +36,7 @@
           "url": "https://inteligencia.com/",
           "email": "direccion@inteligencia.com",
           "telephone": "+52-55-7202-2334",
-          "description": "Firma especializada en diagnóstico operativo de campo, Customer Experience (CX) y Employee Experience (EX) en México y Colombia.",
+          "description": "Firma boutique especializada en diagnóstico operativo en piso, Customer Experience (CX) y Employee Experience (EX) para empresas pequeñas y medianas en México y Colombia.",
           "areaServed": [
             {
               "@type": "Country",
@@ -58,7 +58,6 @@
             "Operational Auditing",
             "Customer Experience (CX)",
             "Employee Experience (EX)",
-            "Turnaround Management",
             "Operational Excellence",
             "Mystery Shopping"
           ]
@@ -67,7 +66,7 @@
           "@type": "Person",
           "@id": "https://inteligencia.com/#founder",
           "name": "Sergio Lubezky",
-          "jobTitle": "Director General",
+          "jobTitle": "Consultor Principal y Fundador",
           "worksFor": {
             "@id": "https://inteligencia.com/#organization"
           },
@@ -395,6 +394,12 @@
             gap: 28px;
         }
 
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 28px;
+        }
+
         .card {
             background-color: var(--bg-white);
             border: 1px solid var(--border-subtle);
@@ -440,19 +445,21 @@
             color: var(--navy-primary);
         }
 
-        .card h3 span.term-en {
-            display: block;
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 0.82rem;
-            font-weight: 600;
-            color: var(--brass);
-            letter-spacing: 0.03em;
-            margin-top: 4px;
-        }
-
         .card p {
             color: var(--navy-body);
             font-size: 0.96rem;
+        }
+
+        .case-detail {
+            margin-top: 14px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border-subtle);
+            font-size: 0.9rem;
+            color: var(--navy-muted);
+        }
+
+        .case-detail strong {
+            color: var(--navy-primary);
         }
 
         /* Metodología (Bloque Azul Noche con Profundidad) */
@@ -562,13 +569,13 @@
 
         /* Sección Mente y Corazón (Puente previo al contacto) */
         .founder-bridge {
-            background-color: var(--bg-paper);
+            background-color: var(--bg-sand);
             padding: 76px 0;
             border-bottom: 1px solid var(--border-subtle);
         }
 
         .founder-card {
-            max-width: 780px;
+            max-width: 820px;
             margin: 0 auto;
             background-color: var(--bg-white);
             border: 1px solid var(--border-subtle);
@@ -579,6 +586,10 @@
             align-items: center;
             gap: 32px;
             box-shadow: 0 10px 28px rgba(10, 17, 40, 0.05);
+        }
+
+        .founder-card-text {
+            flex: 1;
         }
 
         .founder-card-text h3 {
@@ -868,7 +879,7 @@
             .section-paper, .section-sand, .contact-section {
                 padding: 68px 0;
             }
-            .grid-3 {
+            .grid-3, .grid-2 {
                 grid-template-columns: 1fr;
                 gap: 22px;
             }
@@ -882,6 +893,7 @@
                 flex-direction: column;
                 align-items: flex-start;
                 padding: 30px 24px;
+                gap: 20px;
             }
             .btn-carta {
                 width: 100%;
@@ -917,6 +929,7 @@
                 <nav>
                     <a href="#brecha">La Brecha Operativa</a>
                     <a href="#practicas">Áreas de Práctica</a>
+                    <a href="#casos">Casos Reales</a>
                     <a href="#metodologia">Cómo Trabajamos</a>
                     <a href="#contacto">Contacto</a>
                 </nav>
@@ -938,12 +951,12 @@
                     <span class="eyebrow">Diagnóstico Operativo CX / EX</span>
                 </div>
                 <h1>Detectamos las fallas reales de su operación que los reportes internos no muestran.</h1>
-                <p>Cuando una empresa crece, los tableros de control dejan de contar toda la historia. Entramos a su operación como un cliente o un colaborador más para documentar, con hechos reales en piso, qué está frenando sus ventas y por qué se va su talento.</p>
+                <p>Cuando su negocio crece y Usted ya no puede estar en todo, lo que ocurre frente al cliente y dentro del equipo deja de llegarle completo. Bajamos al piso sin aviso para documentar, con hechos reales, qué está frenando sus ventas y por qué se va su gente.</p>
                 <div class="hero-actions">
                     <a href="#contacto" class="btn-primary">Solicitar Conversación Confidencial</a>
                     <span class="presence-badge">
                         <span style="width: 7px; height: 7px; border-radius: 50%; background-color: var(--mx-esmeralda); display: inline-block;"></span>
-                        Operando con clientes en <strong>México y Colombia</strong>
+                        Práctica boutique · Atención directa en <strong>México y Colombia</strong>
                     </span>
                 </div>
             </div>
@@ -954,7 +967,7 @@
                 <div class="section-header">
                     <span class="eyebrow" style="display: block; margin-bottom: 12px;">El Punto Ciego de la Dirección</span>
                     <h2>La Brecha Operativa</h2>
-                    <p>Entre lo que se decide en la sala de juntas y lo que vive el cliente en sucursal suele abrirse una distancia silenciosa. Las auditorías tradicionales avisan antes de llegar; nosotros observamos el día a día tal como ocurre.</p>
+                    <p>Entre lo que Usted planea para su empresa y lo que vive el cliente en el punto de venta suele abrirse una distancia silenciosa. Las revisiones tradicionales avisan antes de llegar; nosotros observamos el día a día tal como ocurre.</p>
                 </div>
 
                 <div class="grid-3">
@@ -963,8 +976,8 @@
                             <span class="dial-marker" style="background-color: var(--mx-esmeralda);"></span>
                             <span class="card-tag">Indicadores Maquillados</span>
                         </div>
-                        <h3>Reportes en verde, piso en rojo <span class="term-en">Watermelon Metrics</span></h3>
-                        <p>Tableros ejecutivos que lucen impecables por fuera para proteger bonos gerenciales, pero que esconden filas interminables, protocolos omitidos y clientes insatisfechos.</p>
+                        <h3>Reportes en verde, piso en rojo</h3>
+                        <p>Resúmenes internos que muestran "todo en orden" para evitar cuestionamientos, mientras en el piso hay filas lentas, protocolos omitidos y clientes insatisfechos.</p>
                     </div>
 
                     <div class="card">
@@ -972,8 +985,8 @@
                             <span class="dial-marker" style="background-color: var(--co-caribe);"></span>
                             <span class="card-tag">Canales Rotos</span>
                         </div>
-                        <h3>Retroalimentación perdida <span class="term-en">Dark Data &amp; Silent Churn</span></h3>
-                        <p>Códigos QR caídos, encuestas desatendidas y flujos digitales rotos en sucursal que provocan que el cliente molesto se vaya en silencio sin dejar rastro en sus métricas.</p>
+                        <h3>Clientes que se van sin quejarse</h3>
+                        <p>Mensajes de WhatsApp sin respuesta, teléfonos que nadie contesta, códigos QR caídos y quejas en el punto de venta que nunca suben hasta el dueño.</p>
                     </div>
 
                     <div class="card">
@@ -981,8 +994,8 @@
                             <span class="dial-marker" style="background-color: var(--latam-coral);"></span>
                             <span class="card-tag">Fuga de Talento</span>
                         </div>
-                        <h3>Rotación temprana <span class="term-en">Early Attrition &amp; Onboarding</span></h3>
-                        <p>Procesos de reclutamiento e integración improvisados que desgastan al personal nuevo en las primeras semanas y disparan el costo de reemplazo.</p>
+                        <h3>Rotación en las primeras semanas</h3>
+                        <p>Procesos de contratación e integración improvisados que desgastan al personal nuevo desde el arranque, frenan la operación y le cuestan tiempo y dinero en volver a capacitar.</p>
                     </div>
                 </div>
             </div>
@@ -993,48 +1006,96 @@
                 <div class="section-header">
                     <span class="eyebrow" style="display: block; margin-bottom: 12px;">Áreas de Práctica</span>
                     <h2>Tres frentes donde cuidamos su rentabilidad</h2>
-                    <p>Intervenciones puntuales en campo para proteger el valor de vida del cliente (LTV) y la estabilidad de sus equipos.</p>
+                    <p>Intervenciones puntuales en campo para proteger la recompra de sus clientes y la estabilidad de su equipo.</p>
                 </div>
 
                 <div class="grid-3">
                     <div class="card">
                         <div class="card-header-meta">
                             <span class="dial-marker" style="background-color: var(--mx-rosa);"></span>
-                            <span class="card-tag">01 / Customer Experience</span>
+                            <span class="card-tag">01 / Experiencia del Cliente</span>
                         </div>
-                        <h3>Auditoría CX en Piso <span class="term-en">Customer Journey</span></h3>
-                        <p>Recorremos el camino real de su cliente en horarios pico y escenarios de alta demanda. Evaluamos tiempos de respuesta, actitud de servicio y manejo de quejas en tiempo real.</p>
+                        <h3>Auditoría CX en Piso</h3>
+                        <p>Recorremos el camino real de su cliente en horarios pico y momentos de alta demanda. Evaluamos tiempos de atención, actitud de servicio y manejo de quejas en tiempo real.</p>
                     </div>
 
                     <div class="card">
                         <div class="card-header-meta">
                             <span class="dial-marker" style="background-color: var(--co-oro);"></span>
-                            <span class="card-tag">02 / Touchpoint Friction</span>
+                            <span class="card-tag">02 / Puntos de Contacto</span>
                         </div>
-                        <h3>Revisión de Fricción Digital <span class="term-en">Omnichannel Stress</span></h3>
-                        <p>Ponemos a prueba cada herramienta de contacto en sucursal (QRs, quioscos, encuestas y canales de atención) para asegurar que funcionen de verdad y capturen la voz del cliente.</p>
+                        <h3>Revisión de Fricción Digital</h3>
+                        <p>Ponemos a prueba cada canal de contacto (WhatsApp, sitio web, Google Maps, códigos QR y atención telefónica) para asegurar que funcionen y no le hagan perder ventas.</p>
                     </div>
 
                     <div class="card">
                         <div class="card-header-meta">
                             <span class="dial-marker" style="background-color: var(--co-caribe);"></span>
-                            <span class="card-tag">03 / Employee Experience</span>
+                            <span class="card-tag">03 / Experiencia del Equipo</span>
                         </div>
-                        <h3>Inmersión EX <span class="term-en">Employee Mystery Shopping</span></h3>
-                        <p>Vivimos desde adentro el proceso de contratación, capacitación y supervisión diaria para detectar qué está provocando la salida temprana de su gente.</p>
+                        <h3>Inmersión EX en Campo</h3>
+                        <p>Observamos desde adentro cómo se contrata, se capacita y se supervisa diariamente a su personal para detectar qué está provocando la salida temprana de su gente.</p>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="metodologia" class="section-sand">
+        <section id="casos" class="section-sand">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow" style="display: block; margin-bottom: 12px;">Evidencia Documentada</span>
+                    <h2>Hallazgos Reales en Campo</h2>
+                    <p>Ejemplos anónimos de fallas detectadas directamente en operación, antes de que los reportes internos registraran el daño.</p>
+                </div>
+
+                <div class="grid-3">
+                    <div class="card">
+                        <div class="card-header-meta">
+                            <span class="dial-marker" style="background-color: var(--co-oro);"></span>
+                            <span class="card-tag">Autoservicio · Colombia</span>
+                        </div>
+                        <h3>Parches que normalizan la fila</h3>
+                        <p>En puntos de venta de alto tráfico, la espera en cajas se volvió tan prolongada que la tienda optó por colocar sillas para los clientes y obligarlos a hacer una segunda fila aparte para pagar servicios básicos.</p>
+                        <div class="case-detail">
+                            <strong>Lectura operativa:</strong> En lugar de destrabar el cobro e integrar el flujo, se transfirió el costo de la ineficiencia al tiempo del cliente.
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header-meta">
+                            <span class="dial-marker" style="background-color: var(--mx-rosa);"></span>
+                            <span class="card-tag">Servicio en Mesa · México</span>
+                        </div>
+                        <h3>Deterioro gradual en hora pico</h3>
+                        <p>Visitas repetidas en distintos días revelaron caída progresiva en tiempos de toma de orden, falta de coordinación entre cocina y piso, y personal nuevo operando sin supervisión.</p>
+                        <div class="case-detail">
+                            <strong>Lectura operativa:</strong> Los tableros de venta seguían estables mientras la experiencia en piso perdía clientes frecuentes cada semana.
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header-meta">
+                            <span class="dial-marker" style="background-color: var(--co-caribe);"></span>
+                            <span class="card-tag">Canales Digitales · LATAM</span>
+                        </div>
+                        <h3>Fricción invisible al dueño</h3>
+                        <p>Cadenas medianas con reseñas repetidas de 1 y 2 estrellas por fallas de entrega en Google Maps, códigos QR de retroalimentación caídos y mensajes de WhatsApp sin respuesta.</p>
+                        <div class="case-detail">
+                            <strong>Lectura operativa:</strong> El presupuesto comercial seguía trayendo prospectos, pero el punto de contacto en sucursal cerraba la puerta al cliente.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="metodologia" class="section-paper">
             <div class="container">
                 <div class="methodology-box">
                     <div>
                         <span class="eyebrow" style="color: var(--brass-light); display: block; margin-bottom: 14px;">Criterio y Ejecución</span>
-                        <h3>Del diagnóstico en campo al control de la operación</h3>
-                        <p>No entregamos presentaciones teóricas ni encuestas de escritorio. Documentamos con hechos concretos lo que sucede en sus sucursales y lo ponemos sobre la mesa de la dirección general.</p>
-                        <p>Con experiencia directa trabajando con empresas en México y Colombia, sabemos leer los matices reales de cada mercado. Y cuando los hallazgos exigen acción inmediata para frenar pérdidas, operamos junto con nuestra práctica de dirección temporal (<a href="https://liderazgointerino.com" target="_blank" rel="noopener noreferrer" style="color: var(--brass-light); text-decoration: none; border-bottom: 1px solid var(--brass-light);">liderazgointerino.com</a>) para estabilizar la operación.</p>
+                        <h3>Del diagnóstico en campo al control de su operación</h3>
+                        <p>Más de 30 años detectando y corrigiendo fallas operativas en piso, sin intermediarios ni analistas junior. El diagnóstico lo realiza directamente el fundador en un plazo acotado de 2 semanas y se entrega exclusivamente al dueño.</p>
+                        <p>No vendemos proyectos eternos ni presentaciones teóricas. Priorizamos el 20% de las fallas que frenan el 80% de su resultado. Y si la operación requiere dirección temporal o respaldo en expansión internacional, contamos también con nuestra práctica en <a href="https://liderazgointerino.com" target="_blank" rel="noopener noreferrer" style="color: var(--brass-light); text-decoration: none; border-bottom: 1px solid var(--brass-light);">liderazgointerino.com</a>.</p>
 
                         <div class="scenarios-strip">
                             <span class="scenarios-label">Escenarios de intervención frecuente</span>
@@ -1048,7 +1109,7 @@
                     <ul class="methodology-list">
                         <li>
                             <span class="step-num" style="color: var(--mx-rosa);">01.</span>
-                            <span><strong>Observación sin aviso:</strong> Vivimos la operación en horas pico y escenarios reales de presión.</span>
+                            <span><strong>Observación sin aviso:</strong> Vivimos su operación en horas pico y escenarios reales de presión.</span>
                         </li>
                         <li>
                             <span class="step-num" style="color: var(--co-oro);">02.</span>
@@ -1056,13 +1117,44 @@
                         </li>
                         <li>
                             <span class="step-num" style="color: var(--co-caribe);">03.</span>
-                            <span><strong>Reporte ejecutivo directo:</strong> Hallazgos claros con impacto en negocio y ruta práctica de solución.</span>
+                            <span><strong>Reporte directo al dueño:</strong> Hallazgos claros con impacto en negocio y ruta práctica de corrección en 2 semanas.</span>
                         </li>
                         <li>
                             <span class="step-num" style="color: var(--mx-esmeralda);">04.</span>
-                            <span><strong>Independencia total:</strong> Sin compromisos internos; reportamos exclusivamente a la alta dirección.</span>
+                            <span><strong>Independencia total:</strong> Sin compromisos internos; trabajamos únicamente para quien cuida el patrimonio.</span>
                         </li>
                     </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="preguntas" class="section-paper" style="padding-top: 0;">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow" style="display: block; margin-bottom: 12px;">Claridad antes de empezar</span>
+                    <h2>Preguntas Frecuentes</h2>
+                </div>
+
+                <div class="grid-2">
+                    <div class="card">
+                        <h3>¿Esto es solo para cadenas grandes?</h3>
+                        <p>No. Las empresas pequeñas y medianas son las que más rápido recuperan ventas cuando corrigen una falla en piso, porque las decisiones no se quedan atrapadas en comités.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>¿Cuánto tiempo toma el diagnóstico?</h3>
+                        <p>Trabajamos con alcance cerrado de 2 semanas en sus puntos críticos de contacto, sin interrumpir su operación diaria ni distraer a su equipo.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>¿Mi equipo se va a dar cuenta?</h3>
+                        <p>No. La observación en piso se realiza con total discreción y confidencialidad, reportando únicamente al dueño o a quien Usted designe.</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>¿Qué recibo al finalizar?</h3>
+                        <p>Un reporte ejecutivo breve y directo al grano: qué está roto, dónde se fuga la venta o el talento y el orden práctico de corrección, sin presentaciones de relleno.</p>
+                    </div>
                 </div>
             </div>
         </section>
@@ -1071,9 +1163,9 @@
             <div class="container">
                 <div class="founder-card">
                     <div class="founder-card-text">
-                        <span class="eyebrow" style="display: block; margin-bottom: 8px; color: var(--brass);">Sergio Lubezky · Director General</span>
+                        <span class="eyebrow" style="display: block; margin-bottom: 8px; color: var(--brass);">Sergio Lubezky · Fundador · Más de 30 años en piso</span>
                         <h3>Mente y Corazón</h3>
-                        <p>Antes de conversar sobre su empresa o nuestra metodología, me gustaría compartirle cómo pienso, qué he aprendido en más de 30 años en piso y por qué creo que en los negocios no existen las casualidades.</p>
+                        <p>Antes de conversar sobre su empresa o nuestra metodología, me gustaría compartirle cómo pienso, qué he aprendido en más de tres décadas trabajando en terreno y por qué creo que en los negocios no existen las casualidades.</p>
                     </div>
                     <button type="button" class="btn-carta" onclick="document.getElementById('founderModal').classList.add('active')">Leer nota personal &rarr;</button>
                 </div>
@@ -1084,7 +1176,7 @@
             <div class="container">
                 <span class="eyebrow" style="display: block; margin-bottom: 14px;">Confidencialidad Absoluta</span>
                 <h2>Hablemos de su operación</h2>
-                <p>Si intuye que sus reportes internos no reflejan lo que realmente pasa frente al cliente o dentro de sus equipos en México o Colombia, conversemos de manera directa y confidencial.</p>
+                <p>Si intuye que sus reportes internos no reflejan lo que realmente pasa frente al cliente o dentro de su equipo en México o Colombia, conversemos de manera directa y confidencial.</p>
                 <div class="contact-links">
                     <a href="mailto:direccion@inteligencia.com" class="btn-primary">direccion@inteligencia.com</a>
                     <a href="https://wa.me/525572022334" target="_blank" rel="noopener noreferrer" class="btn-outline">WhatsApp Directo</a>
@@ -1097,7 +1189,7 @@
     <footer>
         <div class="container footer-content">
             <div>
-                &copy; 2026 <strong>inteligencia.com</strong> &mdash; Diagnóstico Operativo CX / EX &middot; México y Colombia.
+                &copy; 2026 <strong>inteligencia.com</strong> &mdash; Práctica Boutique de Diagnóstico Operativo CX / EX &middot; México y Colombia.
             </div>
             <div class="footer-links" style="font-size: 0.82rem;">
                 <a href="https://inteligencia.com/empresa-en-crisis/">Empresa en Crisis</a>
@@ -1139,16 +1231,16 @@
 
             <p>A eso se le conoce como el <strong>efecto sandía</strong> (<em>watermelon effect</em>): verde por fuera cuando llega a la dirección, pero completamente rojo por dentro. Cuando la información que sube al nivel más alto no es la real. Y eso pasa todos los días en muchos lados.</p>
 
-            <p>En <strong>inteligencia.com</strong> trabajamos como equipo y aliados estratégicos de las empresas privadas para ayudarles a ver exactamente en qué parte está roto el proceso, modificar lo modificable para mejorarlo o construir uno nuevo. Pero nuestro fin último es el bien de todos. No puede haber alguien que esté muy bien a costa de que otros estén muy mal. La meta es que a todos les vaya bien.</p>
+            <p>En <strong>inteligencia.com</strong> trabajo como aliado estratégico de las empresas privadas para ayudarles a ver exactamente en qué parte está roto el proceso, modificar lo modificable para mejorarlo o construir uno nuevo. Pero el fin último es el bien de todos. No puede haber alguien que esté muy bien a costa de que otros estén muy mal. La meta es que a todos les vaya bien.</p>
 
-            <p>Eso es lo que hacemos todos los días. A lo largo de más de tres décadas, hemos ayudado a seres inteligentes a crecer económicamente detectando fallas y fricciones tempranas para corregirlas e ir subiendo a lo largo del camino.</p>
+            <p>Eso es lo que hago todos los días. A lo largo de más de tres décadas, he ayudado a seres inteligentes a crecer económicamente detectando fallas y fricciones tempranas para corregirlas e ir subiendo a lo largo del camino.</p>
 
-            <p>Hoy buscamos personas que sientan que esto les hace sentido. Personas que crean que pueden mejorar mucho simplemente al aceptar, sin duda alguna, que en la vida no existen las casualidades. Solo existen las <strong>causalidades</strong>.</p>
+            <p>Hoy busco personas que sientan que esto les hace sentido. Personas que crean que pueden mejorar mucho simplemente al aceptar, sin duda alguna, que en la vida no existen las casualidades. Solo existen las <strong>causalidades</strong>.</p>
 
             <p>Y una de ellas es que estés leyendo o escuchando esto en este preciso momento. Si esto resuena en tu mente y corazón, ¡qué gustazo!, nos hemos encontrado.</p>
 
             <div class="letter-signature">
-                <strong>Sergio Lubezky y el equipo de inteligencia.com</strong>
+                <strong>Sergio Lubezky · Fundador de inteligencia.com</strong>
                 <span>Diagnóstico Operativo CX / EX · México y Colombia</span>
             </div>
         </div>
@@ -1161,7 +1253,7 @@
             <h3 id="modalTitle">Transparencia y Políticas de Privacidad</h3>
             
             <h4>PRIMERO.- RESPONSABLE DE LA TRANSPARENCIA:</h4>
-            <p>Sergio Lubezky Américus, en representación directa de <strong>inteligencia.com</strong>, con domicilio en Fernando Espinoza 55, Colonia Santa Fe, Ciudad de México, C.P. 01210, México, emite el presente documento para informar a los usuarios sobre las políticas de navegación en nuestro sitio web, en cumplimiento con los principios de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP).</p>
+            <p>Sergio Lubezky Américus, en representación directa de <strong>inteligencia.com</strong>, con sede en Ciudad de México, México, y correo de contacto <strong>direccion@inteligencia.com</strong>, emite el presente documento para informar a los usuarios sobre las políticas de navegación en nuestro sitio web, en cumplimiento con los principios de la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP).</p>
             
             <h4>SEGUNDO.- POLÍTICA DE NO RECOPILACIÓN DE DATOS PERSONALES:</h4>
             <p>Sergio Lubezky Américus informa de manera categórica que no recaba, almacena, trata ni transfiere ningún tipo de dato personal de los usuarios a través de este sitio web. Nuestra plataforma es de carácter exclusivamente informativo. Debido a esto:</p>
@@ -1180,7 +1272,7 @@
             
             <h4>QUINTO.- ACTUALIZACIÓN:</h4>
             <p>Esta política se mantiene vigente y bajo revisión continua para garantizar que la plataforma no vulnere la privacidad de ningún usuario.<br>
-            <em>Última actualización: Noviembre de 2026.</em></p>
+            <em>Última actualización: Diciembre de 2026.</em></p>
         </div>
     </div>
 
